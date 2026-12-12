@@ -5,5 +5,4 @@
     android:accessibilityFlags="flagReportViewIds"
     android:canRetrieveWindowContent="true"
     android:notificationTimeout="100"
-    android:packageNames="com.google.android.youtube,com.instagram.android,com.facebook.katana,com.facebook.lite"
     android:description="@string/service_desc" />
