@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="service_desc">টাইমার চলাকালীন বেছে নেওয়া অ্যাপ ব্লক করার জন্য এই সার্ভিস লাগে।</string>
+    <string name="app_name">Focus Lock</string>
+    <string name="service_desc">নিজের বেছে নেওয়া অ্যাপ এবং Shorts/Reels ব্লক করার জন্য। Used to block the apps and Shorts/Reels you choose.</string>
+    <color name="ic_bg">#6366F1</color>
 </resources>
