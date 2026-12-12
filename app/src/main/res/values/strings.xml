@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Focus Lock</string>
-    <string name="service_desc">নিজের বেছে নেওয়া অ্যাপ এবং Shorts/Reels ব্লক করার জন্য। Used to block the apps and Shorts/Reels you choose.</string>
+    <string name="app_name">Strict Blocker</string>
+    <string name="service_desc">শুধু YouTube, Instagram ও Facebook-এর Reels/Shorts ব্লক করতে। অন্য কোনো অ্যাপ (গ্যালারি সহ) দেখে না। Only used to block Reels/Shorts in YouTube, Instagram and Facebook. It cannot see any other app.</string>
     <color name="ic_bg">#6366F1</color>
+    <color name="bg_dark">#060A16</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+    </style>
 </resources>
