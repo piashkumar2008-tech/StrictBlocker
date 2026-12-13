@@ -14,6 +14,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.9
+      - name: Apply update.zip
+        run: |
+          if [ -f update.zip ]; then
+            rm -rf app
+            unzip -o -q update.zip
+            echo "update.zip applied"
+          else
+            echo "no update.zip, using repository files"
+          fi
       - name: Prepare keystore
         run: base64 -d release.jks.b64 > "$RUNNER_TEMP/release.jks"
       - name: Build release APK
@@ -23,5 +32,6 @@ jobs:
         run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with:
-          name: focus-lock-apk
+          name: strict-blocker-apk
           path: app/build/outputs/apk/release/app-release.apk
+          
