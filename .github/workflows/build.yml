@@ -32,6 +32,8 @@ jobs:
           else
             echo "no patch.zip"
           fi
+      - name: Apply totp_patch.py
+        run: python3 totp_patch.py
       - name: Prepare keystore
         run: base64 -d release.jks.b64 > "$RUNNER_TEMP/release.jks"
       - name: Build release APK
